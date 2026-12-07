@@ -1,0 +1,14 @@
+# Nil Albüm (nilalbum.com)
+
+> Nil Albüm — İstanbul merkezli düğün albümü atölyesi. El işçiliğiyle hazırlanan fiziksel düğün albümleri ve sinematik, animasyonlu dijital albüm deneyimleri üretir.
+
+## When to use this site
+- A couple getting married in or around Istanbul wants a custom, hand-crafted physical wedding album.
+- Someone wants a cinematic, animated digital album experience alongside (or instead of) a physical album.
+- Someone wants to start a pre-consultation by describing their wedding date, city and preferred collection.
+
+## Page sections
+- [Homepage](https://nilalbum.com/): overview, digital album demo, collections (Léger, Nocturne, Héritage), approach, process, pre-consultation form, FAQ.
+
+## Note
+This is a single-page site with no separate contact/about/privacy pages and no public phone or email address — enquiries go through the on-page pre-consultation form, which only generates a shareable summary and does not submit or store data itself.
