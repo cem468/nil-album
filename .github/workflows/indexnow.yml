@@ -31,7 +31,9 @@ jobs:
           time.sleep(60)  # yayinin tamamlanmasi icin
           for i in range(20):
               try:
-                  if urllib.request.urlopen(loc, timeout=15).read().decode().strip() == key:
+                  # Cloudflare varsayilan Python-urllib kimligini 403 ile engelliyor
+                  check = urllib.request.Request(loc, headers={"User-Agent": "Mozilla/5.0 (IndexNow key check)"})
+                  if urllib.request.urlopen(check, timeout=15).read().decode().strip() == key:
                       break
               except Exception:
                   pass
